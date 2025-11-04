@@ -34,8 +34,8 @@
   "author": "Sunny Ghodeswar",
   "license": "MIT",
   "dependencies": {
-    "crashless": "file:../crashless",
-    "express": "latest"
+    "crashless": "latest",
+    "express": "^4.21.2"
   }
 }
 
