@@ -1,0 +1,41 @@
+{
+  "name": "crashless-examples",
+  "version": "1.0.0",
+  "description": "Complete examples for Crashless - from one-liner to production",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test-all-examples.js",
+    "example:one-liner": "node examples/example-one-liner.js",
+    "example:basic": "node examples/example-basic.js",
+    "example:production": "NODE_ENV=production node examples/example-production.js",
+    "example:production-dashboard": "NODE_ENV=production node examples/example-production-dashboard.js",
+    "example:builtin": "node examples/example-builtin-engine.js",
+    "example:prometheus": "node examples/example-prometheus-engine.js",
+    "example:otel": "node examples/example-otel-engine.js",
+    "example:exporters": "node examples/example-exporters.js",
+    "example:full": "node examples/example-full-featured.js",
+    "example:tracing": "node examples/tracing-demo.js",
+    "example:automatic-tracing": "node examples/example-automatic-tracing.js",
+    "example:security": "node examples/example-dashboard-security.js",
+    "example:security:ip": "DASHBOARD_ALLOWED_IPS=\"127.0.0.1\" node examples/example-dashboard-security.js",
+    "example:security:token": "DASHBOARD_SECRET=\"test-secret\" node examples/example-dashboard-security.js",
+    "example:security:prod": "NODE_ENV=production DASHBOARD_ALLOWED_IPS=\"127.0.0.1\" DASHBOARD_SECRET=\"prod-secret\" node examples/example-dashboard-security.js"
+  },
+  "keywords": [
+    "crashless",
+    "examples",
+    "express",
+    "error-handling",
+    "observability",
+    "tracing",
+    "metrics"
+  ],
+  "author": "Sunny Ghodeswar",
+  "license": "MIT",
+  "dependencies": {
+    "crashless": "file:../crashless",
+    "express": "^4.21.2"
+  }
+}
+
